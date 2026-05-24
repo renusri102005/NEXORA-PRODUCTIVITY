@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<section class="dashboard">
+
+<h1>Analytics Dashboard</h1>
+
+<div class="dashboard-card">
+
+<canvas id="myChart"></canvas>
+
+</div>
+
+</section>
+
+<script>
+
+const ctx =
+document.getElementById('myChart');
+
+new Chart(ctx, {
+
+type: 'line',
+
+data: {
+
+labels: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'],
+
+datasets: [{
+
+label: 'Focus Hours',
+
+data: [2, 4, 3, 6, 5],
+
+borderWidth: 3
+
+}]
+
+},
+
+options: {
+
+responsive: true
+
+}
+
+});
+
+</script>
+
+</body>
+
+</html>
